@@ -12,6 +12,8 @@ Passo a passo direto para instalar a plataforma de IA nos **2 nós Supermicro co
 
 **Versões:** OpenShift 4.20 a 4.22 · OpenShift AI 3.5 · Run:ai 3.0.x (Support-Entitled) · NVIDIA GPU Operator 26.7.1+ · RHCL 1.4.x · PostgreSQL 16
 
+**Sem Run:ai e sem Kueue:** [7. tutorial-sem-runai-sem-kueue.md](7.%20tutorial-sem-runai-sem-kueue.md)
+
 **Material de referência:** [arquitetura completa com o nó H200 virtualizado](6.%20arquitetura-h200-virtualizado.md) · [documento anterior, com explicações e riscos](5.%20arquitetura-anterior-h200-em-pods.md) · [operação (Parte 3)](5.%20arquitetura-anterior-h200-em-pods.md#parte-3--operação)
 
 ## Índice
